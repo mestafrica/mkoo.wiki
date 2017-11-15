@@ -34,7 +34,7 @@ This branch is read only. You must not push directly to this branch, if it becom
 ### develop
 Your changes will get merged into develop after review. Essentially, changes contained in pull requests end up being merged into the `develop` branch for further testing before merging into master.
 
-Typically, you would create a local branch for every feature or bug fix you work on. Once you are done with the feature, you push your changes upstream. You can then open a PR for your new changes. To do this, make sure;
+Typically, you would create a local branch for every feature or bug fix you work on. Once you are done with the feature, you push your changes upstream. You can then open a PR for your new changes.
 
 **Git emphasizes the creation of branches for feature development or to create bug fixes.
 During this development you may fetch and merge or rebase the changes from the remote repository at any point in time. The developer may use the pull command instead of the fetch command.**
